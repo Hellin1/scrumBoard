@@ -1,0 +1,17 @@
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\bin\Debug\net9.0\ScrumBoard.Persistence.deps.json
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\bin\Debug\net9.0\ScrumBoard.Persistence.dll
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\bin\Debug\net9.0\ScrumBoard.Persistence.pdb
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\bin\Debug\net9.0\ScrumBoard.Application.dll
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\bin\Debug\net9.0\ScrumBoard.Domain.dll
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\bin\Debug\net9.0\ScrumBoard.Application.pdb
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\bin\Debug\net9.0\ScrumBoard.Domain.pdb
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\obj\Debug\net9.0\ScrumBoard.Persistence.csproj.AssemblyReference.cache
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\obj\Debug\net9.0\ScrumBoard.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\obj\Debug\net9.0\ScrumBoard.Persistence.AssemblyInfoInputs.cache
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\obj\Debug\net9.0\ScrumBoard.Persistence.AssemblyInfo.cs
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\obj\Debug\net9.0\ScrumBoard.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\obj\Debug\net9.0\ScrumBoa.06EDB39E.Up2Date
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\obj\Debug\net9.0\ScrumBoard.Persistence.dll
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\obj\Debug\net9.0\refint\ScrumBoard.Persistence.dll
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\obj\Debug\net9.0\ScrumBoard.Persistence.pdb
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Persistence\obj\Debug\net9.0\ref\ScrumBoard.Persistence.dll

@@ -1,0 +1,6 @@
+@ScrumBoard.API_HostAddress = http://localhost:5095
+
+GET {{ScrumBoard.API_HostAddress}}/Issue/ListIssueTypes/
+Accept: application/json
+
+###

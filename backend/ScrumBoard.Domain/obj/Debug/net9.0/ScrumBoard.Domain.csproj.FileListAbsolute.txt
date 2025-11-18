@@ -1,0 +1,12 @@
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Domain\bin\Debug\net9.0\ScrumBoard.Domain.deps.json
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Domain\bin\Debug\net9.0\ScrumBoard.Domain.dll
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Domain\bin\Debug\net9.0\ScrumBoard.Domain.pdb
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Domain\obj\Debug\net9.0\ScrumBoard.Domain.csproj.AssemblyReference.cache
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Domain\obj\Debug\net9.0\ScrumBoard.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Domain\obj\Debug\net9.0\ScrumBoard.Domain.AssemblyInfoInputs.cache
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Domain\obj\Debug\net9.0\ScrumBoard.Domain.AssemblyInfo.cs
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Domain\obj\Debug\net9.0\ScrumBoard.Domain.csproj.CoreCompileInputs.cache
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Domain\obj\Debug\net9.0\ScrumBoard.Domain.dll
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Domain\obj\Debug\net9.0\refint\ScrumBoard.Domain.dll
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Domain\obj\Debug\net9.0\ScrumBoard.Domain.pdb
+C:\Users\hal1l\RiderProjects\ScrumBoard\ScrumBoard.Domain\obj\Debug\net9.0\ref\ScrumBoard.Domain.dll

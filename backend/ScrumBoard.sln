@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{55C0F3C5-6978-40DB-83E8-31BE547C7D28}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{2279FAAE-D590-428F-A503-3AC5531B393B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{E1BE0220-6BC7-42F0-9DCD-FC5C8DDBA1C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScrumBoard.Application", "ScrumBoard.Application\ScrumBoard.Application.csproj", "{33D306BC-9037-4370-8C3F-69AD3725F16B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScrumBoard.Domain", "ScrumBoard.Domain\ScrumBoard.Domain.csproj", "{5C393D91-A7C7-4E53-A3FC-191705B758FF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScrumBoard.Persistence", "ScrumBoard.Persistence\ScrumBoard.Persistence.csproj", "{8D492B1E-A07F-4826-A44E-222DDE83E84A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScrumBoard.API", "ScrumBoard.API\ScrumBoard.API.csproj", "{848C70D2-CAA4-45BB-8EBA-0EBF928BC635}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{33D306BC-9037-4370-8C3F-69AD3725F16B} = {55C0F3C5-6978-40DB-83E8-31BE547C7D28}
+		{5C393D91-A7C7-4E53-A3FC-191705B758FF} = {55C0F3C5-6978-40DB-83E8-31BE547C7D28}
+		{8D492B1E-A07F-4826-A44E-222DDE83E84A} = {2279FAAE-D590-428F-A503-3AC5531B393B}
+		{848C70D2-CAA4-45BB-8EBA-0EBF928BC635} = {E1BE0220-6BC7-42F0-9DCD-FC5C8DDBA1C8}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{33D306BC-9037-4370-8C3F-69AD3725F16B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33D306BC-9037-4370-8C3F-69AD3725F16B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33D306BC-9037-4370-8C3F-69AD3725F16B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33D306BC-9037-4370-8C3F-69AD3725F16B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C393D91-A7C7-4E53-A3FC-191705B758FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C393D91-A7C7-4E53-A3FC-191705B758FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C393D91-A7C7-4E53-A3FC-191705B758FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C393D91-A7C7-4E53-A3FC-191705B758FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D492B1E-A07F-4826-A44E-222DDE83E84A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D492B1E-A07F-4826-A44E-222DDE83E84A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D492B1E-A07F-4826-A44E-222DDE83E84A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D492B1E-A07F-4826-A44E-222DDE83E84A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{848C70D2-CAA4-45BB-8EBA-0EBF928BC635}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{848C70D2-CAA4-45BB-8EBA-0EBF928BC635}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{848C70D2-CAA4-45BB-8EBA-0EBF928BC635}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{848C70D2-CAA4-45BB-8EBA-0EBF928BC635}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
